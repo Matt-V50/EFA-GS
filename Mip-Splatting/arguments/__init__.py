@@ -54,6 +54,7 @@ class ModelParams(ParamGroup):
         self._white_background = False
         self.data_device = "cuda"
         self.eval = False
+        self.n_views = 0  # > 0: FSGS / DropGaussian sparse split (see readColmapSceneInfo)
         self._kernel_size = 0.1
         # self.use_spatial_gaussian_bias = False
         self.ray_jitter = False
